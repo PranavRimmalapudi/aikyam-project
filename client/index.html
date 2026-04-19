@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — Aikyam USA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body>
+  <div class="auth-layout">
+
+    <!-- Left brand panel (visible on desktop) -->
+    <aside class="auth-brand" aria-hidden="true">
+      <div class="brand-logo">
+        <div class="brand-logo-icon">🪔</div>
+        <div class="brand-logo-text">AIK<span>YAM</span></div>
+      </div>
+      <h2 class="brand-tagline">
+        Rooted in Culture.<br>
+        <em>United in Community.</em>
+      </h2>
+      <p class="brand-description">
+        Aikyam USA brings families together through cultural celebrations, events,
+        and the shared joy of our heritage. Sign in to stay connected.
+      </p>
+      <div class="brand-pillars">
+        <div class="brand-pillar">Cultural Celebrations &amp; Events</div>
+        <div class="brand-pillar">Family Engagement</div>
+        <div class="brand-pillar">Community for All</div>
+      </div>
+    </aside>
+
+    <!-- Right auth panel -->
+    <main class="auth-panel">
+      <div class="auth-card">
+
+        <!-- Mobile logo -->
+        <div class="mobile-logo" aria-hidden="true">
+          <div class="mobile-logo-icon">🪔</div>
+          <div class="mobile-logo-text">AIKYAM USA</div>
+        </div>
+
+        <header class="auth-header">
+          <h1>Welcome back</h1>
+          <div class="auth-divider"></div>
+          <p>Sign in to your Aikyam account</p>
+        </header>
+
+        <div id="form-alert" class="form-alert" role="alert"></div>
+
+        <form id="login-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="email">Email address</label>
+            <div class="input-wrapper">
+              <input
+                class="form-input"
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+              />
+              <span class="input-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+            </div>
+            <span class="field-error" id="email-error" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="password">Password</label>
+            <div class="input-wrapper">
+              <input
+                class="form-input"
+                type="password"
+                id="password"
+                name="password"
+                autocomplete="current-password"
+                placeholder="Your password"
+                required
+              />
+              <button type="button" class="toggle-password" aria-label="Toggle password visibility" data-target="password">
+                <svg class="eye-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+            <span class="field-error" id="password-error" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn-primary" id="submit-btn">
+            <span class="btn-text">Sign In</span>
+            <span class="btn-loader" aria-hidden="true"></span>
+          </button>
+        </form>
+
+        <footer class="auth-footer">
+          <p>New to Aikyam? <a href="register.html">Create an account</a></p>
+        </footer>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/validate.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
